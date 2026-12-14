@@ -1,0 +1,9 @@
+<resources>
+    <color name="background">#121A16</color>
+    <color name="forest_green">#8BC5A1</color>
+    <color name="light_green">#263D31</color>
+    <color name="card_white">#1D2922</color>
+    <color name="text_dark">#F0F4F0</color>
+    <color name="text_gray">#A7B5AA</color>
+    <color name="sos_red">#E36B67</color>
+</resources>
